@@ -90,8 +90,8 @@ Agentic AI on ASP.NET Core: LLM tool calling and vector search.
 ## 📊 GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vigneshwarrs&show_icons=true&theme=dark&hide_border=true" width="48%" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vigneshwarrs&theme=dark&layout=compact&hide_border=true" width="48%" alt="Top languages">
+  <img src="https://github-stats-extended.vercel.app/api?username=Vigneshwarrs&show_icons=true&theme=dark&hide_border=true" width="48%" alt="GitHub stats">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vigneshwarrs&theme=dark&layout=compact&hide_border=true" width="48%" alt="Top languages">
 </div>
 
 ## 🤝 Let's connect
