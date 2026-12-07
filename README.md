@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Madurai,%20India-181717?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
+  <img src="https://img.shields.io/badge/Chennai,%20India-181717?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
   <img src="https://img.shields.io/badge/Open%20to-Remote%20.NET%20roles-2ea44f?style=for-the-badge" alt="Open to remote .NET roles">
 </p>
 
